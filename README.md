@@ -32,3 +32,17 @@ Analizar el desempeño operacional de UrbanFast Logistics S. A. mediante el proc
 - Matplotlib
 - Seaborn
 - Joblib
+
+## Instrucciones de ejecucción
+
+1. Descargar el repositorio desde GitHub mediante la opción **"Code → Download ZIP"** y descomprimir el archivo en el computador.
+2. Abrir Google Colab y cargar el archivo "analisis_principal_urbanfast.ipynb", ubicado en la carpeta "notebooks".
+3. Subir al almacenamiento de sesión de Google Colab los archivos "dataset_set_C_logistica_ultima_milla.xlsx" y "funciones_analisis.py", ubicados en las carpetas "datos" y "scripts", respectivamente.
+4. Seleccionar **"Entorno de ejecución → Ejecutar todo"** para ejecutar el notebook completo.
+5. Verificar que la ejecución finalice sin errores y que se generen los siguientes archivos:
+   - "dashboard_urbanfast.png"
+   - "reporte_operaciones.xlsx"
+   - "reporte_gestion_control.xlsx"
+   - "resultados_urbanfast.joblib"
+
+El procedimiento fue probado satisfactoriamente utilizando los archivos descargados desde el repositorio de GitHub.
